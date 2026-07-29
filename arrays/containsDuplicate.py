@@ -16,4 +16,3 @@
 # print(result.containsDuplicate([1,2,3,4]))
 # print(result.containsDuplicate([1,2,3,1]))
 
-## problem 2 
