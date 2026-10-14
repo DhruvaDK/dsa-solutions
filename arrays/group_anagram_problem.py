@@ -51,6 +51,17 @@
 #                 group[key]=[i]
 #         return list(group.values())
 
-d = {"cat": 3, "dog": 5}
-d["cat"] += 1 
-print(d["cat"])
+# d = {"cat": 3, "dog": 5}
+# d["cat"] += 1 
+# print(d["cat"])
+
+# def group_anagram(str):
+#     group={}
+#     for i in str:
+#         key=tuple(sorted(i))
+#         if key in group:
+#             group[key].append(i)
+#         else:
+#             group[key]=[i]
+#     return list(group.values())
+# print(group_anagram(str = ["eat", "tea", "tan", "ate", "nat", "bat"]))

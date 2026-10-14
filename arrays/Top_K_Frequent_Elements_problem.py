@@ -36,3 +36,31 @@
 #         for j in sorted_res[:k]:
 #             result.append(j[0])
 #         return result
+
+
+# def top_fre(nums): ### counting approch
+#     seen={}
+#     for i in nums:
+#         if i in seen:
+#             seen[i]+=1
+#         else:
+#             seen[i]=1
+#     print(seen)
+# top_fre([1,1,1,2,2,3])
+
+## now again starting top _k_freq
+
+# def top_fre(nums,k):
+#     seen={}
+#     res=[]
+#     for i in nums:
+#         if i in seen:
+#             seen[i]+=1
+#         else:
+#             seen[i]=1
+#     sorted_res=sorted(seen.items(),key=lambda pair:pair[1],reverse=True)
+#     for j in sorted_res[:k]:
+#         res.append(j[0])
+#     return res
+
+# print(top_fre([1,2,2,2,3,4,4,4,4,4],2))

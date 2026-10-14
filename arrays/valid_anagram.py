@@ -49,3 +49,14 @@
 
 # print(Counting.anagram("anagram","nagaram"))
 # print(Counting.anagram("rat","car"))
+
+
+
+def to_check_vowels(filename):
+    count=0
+    vowels="aeiou"
+    for i in filename:
+        if i in vowels:
+            count+=1
+    return count
+print(to_check_vowels("Automation"))
