@@ -15,24 +15,39 @@
 #     print("not")
 
 
-## two pointer approch
-s = "racecar"
 
-left=0
-right=len(s)-1
-is_pal=True
-while left < right:
-    while left < right and not s[left].isalnum():
-        left+=1
-    while left<right and not s[right].isalnum():
-        right-=1
-    if s[left].lower() != s[right].lower():
-        is_pal = False
-        break
-    left+=1
-    right-=1
-if is_pal:
-    print("palindrome")
-else:
-    print("not palindrome")
+
+
+# s = "racecar"
+# res=""
+# for ch in s:
+#     if ch.isalnum():
+#         res=res+ch
+# a=res.lower()
+# b=a[::-1]
+# if a==b:
+
+#     print("palindrome")
+# else:
+#     print("not palindrome")
+
+
+## two pointer approch
+
+# def check_valid_palindrome(s):
+#     left=0
+#     right=len(s)-1
+#     while left < right:
+#         if not s[left].isalnum():
+#             left +=1
+#         elif not s[right].isalnum():
+#             right -=1
+#         elif s[left].lower()!=s[right].lower():
+#             return False
+#         else:
+#             left +=1
+#             right -=1
+#     return True
+# print(check_valid_palindrome("A man, a plan, a canal: Panama"))
+
 
